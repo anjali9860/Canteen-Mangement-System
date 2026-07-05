@@ -1,0 +1,6 @@
+menu.txt
+orders.txt
+earnings.txt
+log.txt
+__pycache__/
+*.pyc
