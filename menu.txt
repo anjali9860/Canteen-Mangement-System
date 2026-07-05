@@ -1,0 +1,25 @@
+Masala Dosa|60|Yes|10
+Idli Sambar|40|Yes|8
+Vada|30|Yes|6
+Poha|35|Yes|7
+Upma|35|Yes|7
+Puri Bhaji|55|Yes|12
+Paneer Sandwich|70|Yes|10
+Veg Burger|65|Yes|12
+French Fries|50|Yes|8
+Spring Roll|60|No|15
+Veg Fried Rice|80|Yes|15
+Veg Noodles|75|Yes|15
+Dal Rice|70|Yes|20
+Rajma Chawal|80|Yes|20
+Chole Bhature|75|Yes|18
+Samosa|20|Yes|5
+Bread Omelette|45|Yes|8
+Tea|15|Yes|3
+Coffee|20|Yes|3
+Cold Coffee|40|Yes|5
+Fresh Lime Soda|30|Yes|4
+Mango Juice|35|Yes|4
+Lassi|40|Yes|5
+Gulab Jamun|30|Yes|2
+Ice Cream|45|No|3
